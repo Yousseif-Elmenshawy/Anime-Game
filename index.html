@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Anime Shooter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HUD -->
+    <div id="hud">
+        <div id="health-bar">
+            <div id="health-fill"></div>
+            <span id="health-text">100</span>
+        </div>
+        <div id="ammo-display">
+            <span id="ammo-current">30</span> / <span id="ammo-max">30</span>
+        </div>
+        <div id="score-display">Score: <span id="score-value">0</span></div>
+        <div id="wave-display">Wave: <span id="wave-value">1</span></div>
+        <div id="weapon-name">Rifle</div>
+    </div>
+
+    <!-- Crosshair -->
+    <div id="crosshair">
+        <div class="crosshair-line top"></div>
+        <div class="crosshair-line right"></div>
+        <div class="crosshair-line bottom"></div>
+        <div class="crosshair-line left"></div>
+        <div class="crosshair-dot"></div>
+    </div>
+
+    <!-- Damage Overlay -->
+    <div id="damage-overlay"></div>
+
+    <!-- Menu / Game Over -->
+    <div id="start-screen">
+        <h1>ANIME SHOOTER</h1>
+        <p>Fight waves of anime enemies!</p>
+        <button id="start-btn" class="menu-btn">START GAME</button>
+        <div class="controls-info">
+            <p>WASD - Move | Mouse - Look | Click - Shoot</p>
+            <p>R - Reload | 1 - Rifle | 2 - Pistol | 3 - Shotgun</p>
+        </div>
+    </div>
+
+    <div id="game-over-screen" style="display:none;">
+        <h1>GAME OVER</h1>
+        <p>Final Score: <span id="final-score">0</span></p>
+        <p>Waves Survived: <span id="final-wave">0</span></p>
+        <button id="restart-btn" class="menu-btn">PLAY AGAIN</button>
+    </div>
+
+    <div id="muzzle-flash"></div>
+    <div id="kill-feed"></div>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
